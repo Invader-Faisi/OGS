@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<?php include_once "components/head.php" ?>
+<?php include_once(FILEURL . "components/head.php") ?>
 
 <body>
-    <?php include_once "components/navbar.php" ?>
+    <?php include_once(FILEURL . "components/navbar.php") ?>
     <div class="slider">
         <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
             <div class="carousel-inner">
@@ -86,6 +86,13 @@
                     }
                 } ?>
             </div>
+            <nav>
+                <ul class="pagination pagination-lg justify-content-center">
+                    <?php for ($i = 1; $i <= $extra; $i++) { ?>
+                        <li class="page-item"><a class="page-link" href="<?php url("/home/index/$i") ?>"><?php echo $i; ?></a></li>
+                    <?php } ?>
+                </ul>
+            </nav>
         </div>
     </div>
 
@@ -127,10 +134,10 @@
     </div>
 
 
-    <?php include_once "components/footer.php" ?>
+    <?php include_once(FILEURL . "components/footer.php") ?>
 
 
-    <?php include_once "components/scripts.php" ?>
+    <?php include_once(FILEURL . "components/scripts.php") ?>
 </body>
 
 </html>

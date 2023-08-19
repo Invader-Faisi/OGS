@@ -8,9 +8,9 @@
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras hendrerit libero pellentesque libero interdum, id mattis felis dictum. Praesent eget lacus tempor justo efficitur malesuada. Cras ut suscipit nisi.</p>
 
                     <ul>
-                        <li>23 Rose Stren Melbourn</li>
-                        <li>sales@smarteyeapps.com</li>
-                        <li>+91 876 766 554</li>
+                        <li>Islamabad, Pakistan</li>
+                        <li>sales@OGS.com</li>
+                        <li>+92 300 1234567</li>
                     </ul>
                 </div>
 
@@ -49,12 +49,12 @@
                     <h4>Top Category</h4>
 
                     <ul>
-                        <li><a href="">Target Statergy</a></li>
-                        <li><a href="">Web Analytics</a></li>
-                        <li><a href="">Page Monitering</a></li>
-                        <li><a href="">Page Optimization</a></li>
-                        <li><a href="">Target Statergy</a></li>
-                        <li><a href="">Email Marketing</a></li>
+                        <li><a href="">Art and Craft</a></li>
+                        <li><a href="">Apparel</a></li>
+                        <li><a href="">Baby Gears</a></li>
+                        <li><a href="">Flowers</a></li>
+                        <li><a href="">Leisure</a></li>
+                        <li><a href="">Electronics</a></li>
                     </ul>
                 </div>
 

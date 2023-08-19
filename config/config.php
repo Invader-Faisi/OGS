@@ -6,3 +6,4 @@ define("DATABASE", "OGS");
 define("PASSWORD", "");
 
 define("BASEURL", "http://localhost/OGS");
+define("FILEURL", $_SERVER['DOCUMENT_ROOT'] . "/OGS/app/views/");

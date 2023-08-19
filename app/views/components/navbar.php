@@ -53,43 +53,43 @@
                 <li class="p-21 px-4"><a class="text-white" href="">Categories <i class="bi pt-2 bi-chevron-down"></i></a>
                     <div class="inner-div">
                         <ul class="">
-                            <li><a href="">Baby</a></li>
-                            <li><a href="">Beauty & Personal Care</a></li>
-                            <li><a href="">Business & Executive Gifts</a></li>
-                            <li><a href="">Chocolates & Cookies</a></li>
-                            <li><a href="">Computer & Mobile Accessories</a></li>
-                            <li><a href="">Flowers & Cakes</a></li>
-                            <li><a href="">Garden Gifts</a></li>
-                            <li><a href="">Gag & Quirky Gifts</a></li>
-                            <li><a href="">Gift Baskets & Hampers</a></li>
-                            <li><a href="">Gift Cards</a></li>
-                            <li><a href="">Home & Living</a></li>
+                            <li><a href="">Art and Craft</a></li>
+                            <li><a href="">Apparel</a></li>
+                            <li><a href="">Baby Gears</a></li>
+                            <li><a href="">Flowers</a></li>
+                            <li><a href="">Leisure</a></li>
+                            <li><a href="">Electronics</a></li>
+                            <li><a href="">Food</a></li>
                             <li><a href="">Jewellery</a></li>
-                            <li><a href="">Love & Romance</a></li>
+                            <li><a href="">Toys</a></li>
                         </ul>
                     </div>
                 </li>
-                <li class="p-21 px-4"><a class="text-white" href="">Pages <i class="bi pt-2 bi-chevron-down"></i></a>
+                <li class="p-21 px-4"><a class="text-white" href="#">Home <i class="bi pt-2 bi-chevron-down"></i></a>
                     <div class="inner-div">
                         <ul class="">
-                            <li><a href="index.html">Home</a></li>
-                            <li><a href="about.html">About US</a></li>
-                            <li><a href="contact.html">Contact US</a></li>
-                            <li><a href="product.html">Product Listing</a></li>
-                            <li><a href="detail.html">Product Detail</a></li>
-                            <li><a href="login.html">login</a></li>
-                            <li><a href="signup.html">Sing Up</a></li>
-                            <li><a href="cart.html">Cart</a></li>
+                            <li><a href="<?php url("/")?>">Products</a></li>
+                            <li><a href="login.html">Cart</a></li>
+                            <li><a href="<?php url("/user/profile")?>">Profile</a></li>
+                            <li><a href="about.html">Order History</a></li>
+                            <li><a href="<?php url("/user/login") ?>">Login</a></li>
+                            <li><a href="<?php url("/user/register") ?>">Register</a></li>
                         </ul>
                     </div>
                 </li>
-                <li class="p-21 px-4"><a class="text-white" href="">Anniversary <i class="bi pt-2 bi-chevron-down"></i></a></li>
-                <li class="p-21 px-4"><a class="text-white" href="">Birthday <i class="bi pt-2 bi-chevron-down"></i></a></li>
-                <li class="p-21 px-4"><a class="text-white" href="">Personal <i class="bi pt-2 bi-chevron-down"></i></a></li>
-                <li class="p-21 px-4"><a class="text-white" href="">Reception <i class="bi pt-2 bi-chevron-down"></i></a></li>
-                <li class="p-21 px-4"><a class="text-white" href="">Occasions </a></li>
-
-                <li class="p-21 px-4"><a class="text-white" href="">Surprise </a></li>
+                <li class="p-21 px-4"><a class="text-white" href="">Promotions <i class="bi pt-2 bi-chevron-down"></i></a>
+                    <div class="inner-div">
+                        <ul class="">
+                            <li><a href="index.html">Mother's Day</a></li>
+                            <li><a href="login.html">Eid Discount</a></li>
+                            <li><a href="about.html">Azadi Offers</a></li>
+                            <li><a href="about.html">Valentine Day</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="p-21 px-4"><a class="text-white" href="">Suggestions </a></li>
+                <li class="p-21 px-4"><a class="text-white" href="">About Us </a></li>
+                <li class="p-21 px-4"><a class="text-white" href="">Contact Us </a></li>
             </ul>
         </div>
     </div>

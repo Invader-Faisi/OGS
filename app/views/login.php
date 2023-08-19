@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<?php include_once "components/head.php" ?>
+<?php include_once(FILEURL . "components/head.php") ?>
 
 <body>
-    <?php include_once "components/navbar.php" ?>
+    <?php include_once(FILEURL . "components/navbar.php") ?>
 
     <!--  ************************* Page Title / Bread Crums ************************** -->
     <div class="page-nav no-margin row">
@@ -50,7 +50,7 @@
 
                             </div>
                             <div class="col-md-8">
-                                <button class="btn btn-danger">Click to Login</button>
+                                <button class="btn btn-primary">Click to Login</button>
                             </div>
                         </div>
                     </div>
@@ -64,10 +64,10 @@
 
 
 
-    <?php include_once "components/footer.php" ?>
+    <?php include_once(FILEURL . "components/footer.php") ?>
 
 
-    <?php include_once "components/scripts.php" ?>
+    <?php include_once(FILEURL . "components/scripts.php") ?>
 </body>
 
 </html>

@@ -16,4 +16,9 @@ class User extends OGS
     {
         $this->view("register");
     }
+
+    public function profile()
+    {
+        $this->view("user/profile");
+    }
 }

@@ -6,7 +6,7 @@ class OGS
     {
     }
 
-    public function view($viewName, $data = [])
+    public function view($viewName, $data = [], $extra = null)
     {
         if (file_exists("../app/views/" . $viewName . ".php")) {
 

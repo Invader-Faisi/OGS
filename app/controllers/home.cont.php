@@ -8,16 +8,10 @@ class Home extends OGS
         $this->main = $this->model('main');
     }
 
-    public function index()
+    public function index($page = 1)
     {
-        $data = $this->main->index();
-        $this->view("index", $data);
-
-        // foreach ($data as $row) {
-        //     echo $row['name'];
-        // }
-
-        // $a = array('error' => 'fadfadfa');
-        // echo $a['error'];
+        $data = $this->main->index($page);
+        $pages = $this->main->pages();
+        $this->view("index", $data, $pages);
     }
 }

@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<?php include_once "components/head.php" ?>
+<?php include_once(FILEURL . "components/head.php") ?>
 
 <body>
-    <?php include_once "components/navbar.php" ?>
+    <?php include_once(FILEURL . "components/navbar.php") ?>
 
     <!--  ************************* Page Title Starts Here ************************** -->
     <div class="page-nav no-margin row">
         <div class="container">
             <div class="row">
-                <h2 class="text-start">Register Page</h2>
+                <h2 class="text-start">Registration Page</h2>
                 <ul>
                     <li> <a href="<?php url("/") ?>"><i class="bi bi-house-door"></i> Home</a></li>
                     <li><i class="bi bi-chevron-double-right pe-2"></i> User Registration</li>
@@ -24,7 +24,7 @@
     <div class="container-fluid big-padding">
         <div class="container">
             <div class="row">
-                <div class="col-xl-6 col-lg-7 col-md-10 py-5 mx-auto">
+                <div class="col-xl-8 col-lg-10 col-md-12 py-5 mx-auto">
                     <div class="login-card bg-white shadow-md p-5">
                         <h4 class="text-center mb-5">Registration Form</h4>
                         <div class="form-row row">
@@ -77,8 +77,7 @@
 
                             </div>
                             <div class="col-md-8">
-                                <button class="btn btn-danger">Click to Login</button>
-                                <a href=""><span class="float-end pt-2">forget Password ?</span></a>
+                                <button class="btn btn-primary">Register</button>
                             </div>
                         </div>
                     </div>
@@ -92,10 +91,10 @@
 
 
 
-    <?php include_once "components/footer.php" ?>
+    <?php include_once(FILEURL . "components/footer.php") ?>
 
 
-    <?php include_once "components/scripts.php" ?>
+    <?php include_once(FILEURL . "components/scripts.php") ?>
 </body>
 
 </html>
