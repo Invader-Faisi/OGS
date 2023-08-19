@@ -9,12 +9,17 @@
         <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
             <div class="carousel-inner">
                 <div class="carousel-item active">
-                    <img src="<?php image("slider/s1.jpg") ?>" class="d-block w-100" alt="...">
+                    <img src="<?php image("slider/s1.jpg") ?>" class="d-block w-100" height="500" alt="...">
                 </div>
                 <div class="carousel-item">
-                    <img src="<?php image("slider/s2.jpg") ?>" class="d-block w-100" alt="...">
+                    <img src="<?php image("slider/s2.jpg") ?>" class="d-block w-100" height="500" alt="...">
                 </div>
-
+                <div class="carousel-item">
+                    <img src="<?php image("slider/s3.jpg") ?>" class="d-block w-100" height="500" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="<?php image("slider/s4.jpg") ?>" class="d-block w-100" height="500" alt="...">
+                </div>
             </div>
             <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
                 <span class="carousel-control-prev-icon" aria-hidden="true"></span>
@@ -27,335 +32,75 @@
         </div>
     </div>
 
-    <div class="latest-products pt-5 pb-0">
+    <div class="latest-products pt-5 pb-0 mb-5">
         <div class="container-xl">
             <div class="section-tile row">
-                <div class="col-md-10 text-center mx-auto">
-                    <h2>Featured Products</h2>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris sit amet est sit amet sem malesuada bibendum. Nulla eget mauris at dolor fermentum blandit. Maecenas</p>
+                <div class="col-md-10 text-center mx-auto mb-2">
+                    <h2 class="text-primary fw-bold">Trending Gift</h2>
+                    <p>The hottest trending gift right now is a personalized digital art frame that displays an ever-changing gallery of your favorite photos and artworks.</p>
                 </div>
             </div>
             <div class="row mt-5">
-                <div class="col-lg-3 col-md-4 mb-4">
-                    <div class="bg-white p-2 shadow-md">
-                        <div class="text-center">
-                            <a href="detail.html">
-                                <img src="<?php image("product/p1.jpg") ?>" alt="">
-                            </a>
-                        </div>
-                        <div class="detail p-2">
-                            <h4 class="mb-1 fs-5 fw-bold">Personalised Birthday Easel</h4>
-                            <b class="fs-4 text-primary">$44.00</b>
-                            <s class="fs-5 ps-3">60.00</s>
-
-                            <ul class="mt-0 vgth">
-                                <li class="fs-8">
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li class="float-end gvi">
-                                    <i class="bi text-primary bi-heart-fill"></i>
-                                </li>
-                            </ul>
-                            <div class="row pt-2">
-                                <div class="col-md-6">
+                <?php
+                if (array_key_exists("error", $data)) {
+                    echo '<div class="alert alert-danger" role="alert">
+                                ' . $data["error"] . '
+                                </div>';
+                } else {
+                    foreach ($data as $row) {
+                        $image = $row['image'];
+                        echo '<div class="col-lg-3 col-md-4 mb-4">
+                            <div class="bg-white p-2 shadow-md">
+                                <div class="text-center">
                                     <a href="detail.html">
-                                        <button class="btn mb-2 fw-bold w-100 btn-primary">Buy Now</button>
+                                        <img src="' . BASEURL . '/assets/images/product/' . $image . '.jpg"  width="300" height="250" alt="Product Image">
                                     </a>
                                 </div>
-                                <div class="col-md-6">
-                                    <button class="btn fw-bold w-100 btn-outline-primary">Add to Cart</button>
+                                <div class="detail p-2">
+                                    <h4 class="mb-1 fs-5 fw-bold">' . $row["name"] . '</h4>
+                                    <b class="fs-4 text-primary">$' . $row["price"] . '</b>
+
+                                    <ul class="mt-0 vgth">
+                                        <li class="fs-8">
+                                            <i class="bi text-warning bi-star-fill"></i>
+                                            <i class="bi text-warning bi-star-fill"></i>
+                                            <i class="bi text-warning bi-star-fill"></i>
+                                            <i class="bi text-warning bi-star-fill"></i>
+                                            <i class="bi text-warning bi-star-fill"></i>
+                                        </li>
+                                        <li class="float-end gvi">
+                                            <b class="text-secondaru">' . $row["category"] . '</b>
+                                        </li>
+                                    </ul>
+                                    <div class="row pt-2">
+                                        <div class="col-md-6">
+                                            <p class="btn mb-2 fw-bold w-100 btn-primary">Buy Now</p>                                            
+                                        </div>
+                                        <div class="col-md-6">
+                                            <button class="btn fw-bold w-100 btn-outline-primary">Add to Cart</button>
+                                        </div>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-3 col-md-4 mb-4">
-                    <div class="bg-white p-2 shadow-md">
-                        <div class="text-center">
-                            <a href="detail.html">
-                                <img src="<?php image("product/p2.jpg") ?>" alt="">
-                            </a>
-                        </div>
-                        <div class="detail p-2">
-                            <h4 class="mb-1 fs-5 fw-bold">Personalised Birthday Easel</h4>
-                            <b class="fs-4 text-primary">$44.00</b>
-                            <s class="fs-5 ps-3">60.00</s>
-
-                            <ul class="mt-0 vgth">
-                                <li class="fs-8">
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li class="float-end gvi">
-                                    <i class="bi text-primary bi-heart-fill"></i>
-                                </li>
-                            </ul>
-                            <div class="row pt-2">
-                                <div class="col-md-6">
-                                    <a href="detail.html">
-                                        <button class="btn mb-2 fw-bold w-100 btn-primary">Buy Now</button>
-                                    </a>
-                                </div>
-                                <div class="col-md-6">
-                                    <button class="btn fw-bold w-100 btn-outline-primary">Add to Cart</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-3 col-md-4 mb-4">
-                    <div class="bg-white p-2 shadow-md">
-                        <div class="text-center">
-                            <a href="detail.html">
-                                <img src="<?php image("product/p3.jpg") ?>" alt="">
-                            </a>
-                        </div>
-                        <div class="detail p-2">
-                            <h4 class="mb-1 fs-5 fw-bold">Personalised Birthday Easel</h4>
-                            <b class="fs-4 text-primary">$44.00</b>
-                            <s class="fs-5 ps-3">60.00</s>
-
-                            <ul class="mt-0 vgth">
-                                <li class="fs-8">
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li class="float-end gvi">
-                                    <i class="bi text-primary bi-heart-fill"></i>
-                                </li>
-                            </ul>
-                            <div class="row pt-2">
-                                <div class="col-md-6">
-                                    <a href="detail.html">
-                                        <button class="btn mb-2 fw-bold w-100 btn-primary">Buy Now</button>
-                                    </a>
-                                </div>
-                                <div class="col-md-6">
-                                    <button class="btn fw-bold w-100 btn-outline-primary">Add to Cart</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-3 col-md-4 mb-4">
-                    <div class="bg-white p-2 shadow-md">
-                        <div class="text-center">
-                            <a href="detail.html">
-                                <img src="<?php image("product/p4.jpg") ?>" alt="">
-                            </a>
-                        </div>
-                        <div class="detail p-2">
-                            <h4 class="mb-1 fs-5 fw-bold">Personalised Birthday Easel</h4>
-                            <b class="fs-4 text-primary">$44.00</b>
-                            <s class="fs-5 ps-3">60.00</s>
-
-                            <ul class="mt-0 vgth">
-                                <li class="fs-8">
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li class="float-end gvi">
-                                    <i class="bi text-primary bi-heart-fill"></i>
-                                </li>
-                            </ul>
-                            <div class="row pt-2">
-                                <div class="col-md-6">
-                                    <a href="detail.html">
-                                        <button class="btn mb-2 fw-bold w-100 btn-primary">Buy Now</button>
-                                    </a>
-                                </div>
-                                <div class="col-md-6">
-                                    <button class="btn fw-bold w-100 btn-outline-primary">Add to Cart</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="col-lg-3 col-md-4 mb-4">
-                    <div class="bg-white p-2 shadow-md">
-                        <div class="text-center">
-                            <a href="detail.html">
-                                <img src="<?php image("product/p2.jpg") ?>" alt="">
-                            </a>
-                        </div>
-                        <div class="detail p-2">
-                            <h4 class="mb-1 fs-5 fw-bold">Personalised Birthday Easel</h4>
-                            <b class="fs-4 text-primary">$44.00</b>
-                            <s class="fs-5 ps-3">60.00</s>
-
-                            <ul class="mt-0 vgth">
-                                <li class="fs-8">
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li class="float-end gvi">
-                                    <i class="bi text-primary bi-heart-fill"></i>
-                                </li>
-                            </ul>
-                            <div class="row pt-2">
-                                <div class="col-md-6">
-                                    <a href="detail.html">
-                                        <button class="btn mb-2 fw-bold w-100 btn-primary">Buy Now</button>
-                                    </a>
-                                </div>
-                                <div class="col-md-6">
-                                    <button class="btn fw-bold w-100 btn-outline-primary">Add to Cart</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-3 col-md-4 mb-4">
-                    <div class="bg-white p-2 shadow-md">
-                        <div class="text-center">
-                            <a href="detail.html">
-                                <img src="<?php image("product/p1.jpg") ?>" alt="">
-                            </a>
-                        </div>
-                        <div class="detail p-2">
-                            <h4 class="mb-1 fs-5 fw-bold">Personalised Birthday Easel</h4>
-                            <b class="fs-4 text-primary">$44.00</b>
-                            <s class="fs-5 ps-3">60.00</s>
-
-                            <ul class="mt-0 vgth">
-                                <li class="fs-8">
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li class="float-end gvi">
-                                    <i class="bi text-primary bi-heart-fill"></i>
-                                </li>
-                            </ul>
-                            <div class="row pt-2">
-                                <div class="col-md-6">
-                                    <a href="detail.html">
-                                        <button class="btn mb-2 fw-bold w-100 btn-primary">Buy Now</button>
-                                    </a>
-                                </div>
-                                <div class="col-md-6">
-                                    <button class="btn fw-bold w-100 btn-outline-primary">Add to Cart</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-3 col-md-4 mb-4">
-                    <div class="bg-white p-2 shadow-md">
-                        <div class="text-center">
-                            <a href="detail.html">
-                                <img src="<?php image("product/p4.jpg") ?>" alt="">
-                            </a>
-                        </div>
-                        <div class="detail p-2">
-                            <h4 class="mb-1 fs-5 fw-bold">Personalised Birthday Easel</h4>
-                            <b class="fs-4 text-primary">$44.00</b>
-                            <s class="fs-5 ps-3">60.00</s>
-
-                            <ul class="mt-0 vgth">
-                                <li class="fs-8">
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li class="float-end gvi">
-                                    <i class="bi text-primary bi-heart-fill"></i>
-                                </li>
-                            </ul>
-                            <div class="row pt-2">
-                                <div class="col-md-6">
-                                    <a href="detail.html">
-                                        <button class="btn mb-2 fw-bold w-100 btn-primary">Buy Now</button>
-                                    </a>
-                                </div>
-                                <div class="col-md-6">
-                                    <button class="btn fw-bold w-100 btn-outline-primary">Add to Cart</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-3 col-md-4 mb-4">
-                    <div class="bg-white p-2 shadow-md">
-                        <div class="text-center">
-                            <img src="<?php image("product/p3.jpg") ?>" alt="">
-                        </div>
-                        <div class="detail p-2">
-                            <h4 class="mb-1 fs-5 fw-bold">Personalised Birthday Easel</h4>
-                            <b class="fs-4 text-primary">$44.00</b>
-                            <s class="fs-5 ps-3">60.00</s>
-
-                            <ul class="mt-0 vgth">
-                                <li class="fs-8">
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi text-warning bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li class="float-end gvi">
-                                    <i class="bi text-primary bi-heart-fill"></i>
-                                </li>
-                            </ul>
-                            <div class="row pt-2">
-                                <div class="col-md-6">
-                                    <button class="btn mb-2 fw-bold w-100 btn-primary">Buy Now</button>
-                                </div>
-                                <div class="col-md-6">
-                                    <button class="btn fw-bold w-100 btn-outline-primary">Add to Cart</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+                        </div>';
+                    }
+                } ?>
             </div>
         </div>
     </div>
 
     <div class="ad-cover container-fluid pb-4">
         <div class="container-lg">
-            <div class="col-md-10 text-center mx-auto">
-                <h2>Lavish Wrappings</h2>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris sit amet est sit amet sem malesuada bibendum. Nulla eget mauris at dolor fermentum blandit. Maecenas</p>
+            <div class="col-md-10 text-center mx-auto mb-2">
+                <h2 class="text-primary fw-bold">Lavish Wrappings</h2>
+                <p>Each carefully chosen item was presented in lavish wrappings, adorned with satin ribbons and intricate details, creating an aura of luxury and anticipation.</p>
             </div>
             <div class="row">
-                <div class="col-md-4">
-                    <img class="bg-white shadow-md p-2" src="<?php image("ads/1.webp") ?>" alt="">
-                </div>
-                <div class="col-md-4">
-                    <img class="bg-white shadow-md p-2" src="<?php image("ads/a2.webp") ?>" alt="">
-                </div>
-                <div class="col-md-4">
-                    <img class="bg-white shadow-md p-2" src="<?php image("ads/a3.webp") ?>" alt="">
-                </div>
+                <?php for ($i = 1; $i <= 6; $i++) { ?>
+                    <div class="col-md-4 mb-2">
+                        <img class="bg-white shadow-md p-2" src="<?php image("ads/wrap-$i.jpg") ?>" alt="">
+                    </div>
+                <?php } ?>
             </div>
         </div>
     </div>
@@ -364,68 +109,24 @@
         <div class="container">
             <div class="section-tile row">
                 <div class="col-md-10 text-center mx-auto">
-                    <h2>Popular Brands</h2>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris sit amet est sit amet sem malesuada bibendum. Nulla eget mauris at dolor fermentum blandit. Maecenas</p>
+                    <h2 class="text-primary fw-bold">Popular Brands</h2>
+                    <p>The fashion-conscious crowd gravitates towards popular brands, recognizing their quality and style as symbols of modern trends and status.</p>
                 </div>
             </div>
             <div class="row pt-5">
-                <div class="col-lg-2 col-md-4 col-6 mb-4">
-                    <div class="brand-cover">
-                        <img src="<?php image("brand/1.jpeg") ?>" alt="">
-                    </div>
-                </div>
 
-                <div class="col-lg-2 col-md-4 col-6 mb-4">
-                    <div class="brand-cover">
-                        <img src="<?php image("brand/client-02.jpeg") ?>" alt="">
+                <?php for ($i = 1; $i <= 6; $i++) { ?>
+                    <div class="col-lg-2 col-md-4 col-6 mb-4">
+                        <div class="brand-cover">
+                            <img src="<?php image("brand/client-0$i.jpeg") ?>" alt="">
+                        </div>
                     </div>
-                </div>
-
-                <div class="col-lg-2 col-md-4 col-6 mb-4">
-                    <div class="brand-cover">
-                        <img src="<?php image("brand/client-03.jpeg") ?>" alt="">
-                    </div>
-                </div>
-
-                <div class="col-lg-2 col-md-4 col-6 mb-4">
-                    <div class="brand-cover">
-                        <img src="<?php image("brand/client-04.jpeg") ?>" alt="">
-                    </div>
-                </div>
-
-                <div class="col-lg-2 col-md-4 col-6 mb-4">
-                    <div class="brand-cover">
-                        <img src="<?php image("brand/client-05.jpeg") ?>" alt="">
-                    </div>
-                </div>
-
-                <div class="col-lg-2 col-md-4 col-6 mb-4">
-                    <div class="brand-cover">
-                        <img src="<?php image("brand/client-06.jpeg") ?>" alt="">
-                    </div>
-                </div>
-
-                <div class="col-lg-2 col-md-4 col-6 mb-4">
-                    <div class="brand-cover">
-                        <img src="<?php image("brand/client-04.jpeg") ?>" alt="">
-                    </div>
-                </div>
-
-
-                <div class="col-lg-2 col-md-4 col-6 mb-4">
-                    <div class="brand-cover">
-                        <img src="<?php image("brand/client-03.jpeg") ?>" alt="">
-                    </div>
-                </div>
-
-                <div class="col-lg-2 col-md-4 col-6 mb-4">
-                    <div class="brand-cover">
-                        <img src="<?php image("brand/client-05.jpeg") ?>" alt="">
-                    </div>
-                </div>
+                <?php } ?>
             </div>
         </div>
     </div>
+
+
     <?php include_once "components/footer.php" ?>
 
 

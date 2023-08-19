@@ -20,7 +20,7 @@
     <div class="logo-contaienr p-2">
         <div class="container">
             <div class="row">
-                <div class="col-md-3 col-10 pt-1 pb-2">
+                <div class="col-md-3 col-9 pt-1 pb-2">
                     <a href="<?php url("/") ?>">
                         <img class="logo" src="<?php image("logo.png") ?>" alt="">
                     </a>
@@ -31,7 +31,7 @@
                         <span class="input-group-text sit border-start-0" id="basic-addon2"><i class="bi bi-search"></i></span>
                     </div>
                 </div>
-                <div class="col-md-3 col-2 pt-1 text-end">
+                <div class="col-md-3 col-3 pt-1 text-end">
                     <a href="cart.html">
                         <button type="button" class="btn btn-light shadow-md border position-relative">
                             <i class="bi fs-4 bi-basket"></i>
