@@ -4,14 +4,14 @@
             <div class="row">
                 <div class="col-md-8">
                     <ul class="d-inline-flex pt-0 pt-md-2 fs-6">
-                        <li class="p-2 "><i class="bi bi-envelope"></i> Support@smarteyeapps.com</li>
-                        <li class="p-2 d-none d-md-block"><i class="bi bi-headphones"></i> +987 676 7676 676</li>
+                        <li class="p-2 "><i class="bi bi-envelope"></i> Support@OGS.com</li>
+                        <li class="p-2 d-none d-md-block"><i class="bi bi-headphones"></i> +92 300 1234567</li>
                     </ul>
                 </div>
                 <div class="col-md-4 d-flex align-items-end">
                     <ul class="ms-auto d-inline-flex">
-                        <li class="p-2"><a target="_blank" href=""><button class="btn px-4 btn-danger">Login</button></a></li>
-                        <li class="p-2"><a target="_blank" href=""><button class="btn px-4 btn-outline-danger">Sign Up</button></a></li>
+                        <li class="p-2"><a href="<?php url("/user/login") ?>"><button class="btn px-4 btn-primary">Login</button></a></li>
+                        <li class="p-2"><a href="<?php url("/user/register") ?>"><button class="btn px-4 btn-outline-primary">Sign Up</button></a></li>
                     </ul>
                 </div>
             </div>
@@ -20,9 +20,9 @@
     <div class="logo-contaienr p-2">
         <div class="container">
             <div class="row">
-                <div class="col-md-3 col-9 pt-1 pb-2">
-                    <a href="index.html">
-                        <img class="logo" src="assets/images/logo.jpg" alt="">
+                <div class="col-md-3 col-10 pt-1 pb-2">
+                    <a href="<?php url("/") ?>">
+                        <img class="logo" src="<?php image("logo.png") ?>" alt="">
                     </a>
                 </div>
                 <div class="col-md-6 d-none d-md-block pt-2">
@@ -31,30 +31,20 @@
                         <span class="input-group-text sit border-start-0" id="basic-addon2"><i class="bi bi-search"></i></span>
                     </div>
                 </div>
-                <div class="col-md-3 col-3 pt-1 text-end">
+                <div class="col-md-3 col-2 pt-1 text-end">
                     <a href="cart.html">
                         <button type="button" class="btn btn-light shadow-md border position-relative">
                             <i class="bi fs-4 bi-basket"></i>
-                            <span class="position-absolute fs-6 top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                            <span class="position-absolute fs-6 top-0 start-100 translate-middle badge rounded-pill bg-primary">
                                 2
-
                             </span>
                         </button>
                     </a>
-
-                    <button type="button" class="btn d-none d-md-inline-block ms-3 btn-light shadow-md border position-relative">
-                        <i class="bi fs-4 bi-heart"></i>
-                        <span class="position-absolute fs-6 top-0 start-100 translate-middle badge rounded-pill bg-warning">
-                            2
-
-                        </span>
-                    </button>
-
                 </div>
             </div>
         </div>
     </div>
-    <div class="menu-bar bg-danger container-fluid border-top">
+    <div class="menu-bar bg-primary container-fluid border-top">
         <div class="container">
             <h6 class="d-md-none text-white p-3 mb-0 fw-bold">Menu
                 <a class="text-white" data-bs-target="#menu" data-bs-toggle="collapse" aria-expanded="false" aria-controls="menu"><i class="bi cp bi-list float-end fs-1 dmji"></i></a>

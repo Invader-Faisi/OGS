@@ -19,7 +19,7 @@
 
                     <div class="post-row">
                         <div class="image">
-                            <img src="assets/images/blog/1.jpg" alt="">
+                            <img src="<?php image("blog/1.jpg") ?>" alt="">
                         </div>
                         <div class="detail ps-2">
                             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras hendrerit </p>
@@ -28,7 +28,7 @@
 
                     <div class="post-row">
                         <div class="image">
-                            <img src="assets/images/blog/7.jpg" alt="">
+                            <img src="<?php image("blog/7.jpg") ?>" alt="">
                         </div>
                         <div class="detail p-2">
                             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras hendrerit </p>
@@ -37,7 +37,7 @@
 
                     <div class="post-row">
                         <div class="image">
-                            <img src="assets/images/blog/6.jpg" alt="">
+                            <img src="<?php image("blog/6.jpg") ?>" alt="">
                         </div>
                         <div class="detail ps-2">
                             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras hendrerit </p>
@@ -83,14 +83,8 @@
 </footer>
 <div class="copy">
     <div class="container">
-        <a href="#">2023 &copy; All Rights Reserved | Designed and Developed OGS.com</a>
-
-        <span>
-            <a href=""><i class="fab fa-github"></i></a>
-            <a href=""><i class="fab fa-google-plus-g"></i></a>
-            <a href="#"><i class="fab fa-pinterest-p"></i></a>
-            <a href="#"><i class="fab fa-twitter"></i></a>
-            <a href="#"><i class="fab fa-facebook-f"></i></a>
-        </span>
+        <p class="text-center">
+            <a href="#">2023 &copy; All Rights Reserved | Designed and Developed OGS.com</a>
+        </p>
     </div>
 </div>
